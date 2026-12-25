@@ -1,0 +1,16 @@
+*.p12
+*.keystore
+*.jks
+*.pem
+*.key
+*.apk
+*.idsig
+*.gz
+*.zip
+/classes/
+/dex/
+/lib/
+/buildlog
+/local.properties
+/.idea/
+.env
